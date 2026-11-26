@@ -1,7 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 sitemap.xsd">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://barrybecker4.org/</loc>
     <changefreq>monthly</changefreq>
@@ -63,6 +61,31 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://barrybecker4.org/personal/near_death_exps.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://barrybecker4.org/personal/shannas_pearls.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://barrybecker4.org/personal/favorites/favorite-books.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://barrybecker4.org/personal/favorites/favorite-movies.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://barrybecker4.org/personal/favorites/favorite-recipes.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://barrybecker4.org/interests/go/go-lessons.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
@@ -71,6 +94,11 @@
     <loc>https://barrybecker4.org/interests/go/go_terminology.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://barrybecker4.org/interests/go/go_club_calendar.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://barrybecker4.org/interests/puzzles/puzzles.html</loc>
@@ -83,6 +111,46 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://barrybecker4.org/interests/aikido/aikido_grammar.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://barrybecker4.org/interests/aikido/all_techniques.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://barrybecker4.org/interests/aikido/all_unique.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://barrybecker4.org/interests/aikido/technique_builder.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://barrybecker4.org/interests/aikido/technique_builder_desc.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://barrybecker4.org/interests/aikido/testing_thoughts.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://barrybecker4.org/interests/bitcoin.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://barrybecker4.org/interests/computer_power.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://barrybecker4.org/professional/patents.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
@@ -90,6 +158,21 @@
   <url>
     <loc>https://barrybecker4.org/professional/resume/resume.html</loc>
     <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://barrybecker4.org/professional/journal_papers.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://barrybecker4.org/professional/psycho_profile.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://barrybecker4.org/multiplayer-games/</loc>
+    <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
@@ -108,9 +191,14 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://barrybecker4.org/multiplayer-games/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://barrybecker4.org/bb4-projects/bb4-adventure/adventure_index.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://barrybecker4.org/bb4-projects/bb4-common/run-instructions.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://barrybecker4.org/programming-projects/zen_garden/zen_garden.html</loc>
@@ -118,18 +206,148 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://barrybecker4.org/programming-projects/bayes-rule-viz/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://barrybecker4.org/programming-projects/btc-price-model/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://barrybecker4.org/programming-projects/go-score-estimator/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://barrybecker4.org/programming-projects/wealth-concentration-model/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://barrybecker4.org/programming-projects/economy-simulation/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://barrybecker4.org/programming-projects/economy-simulation/economy-analysis1.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://barrybecker4.org/programming-projects/economy-simulation/economy-analysis2.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://barrybecker4.org/programming-projects/economy-simulation/economic-analysis-inequality.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://barrybecker4.org/programming-projects/economy-simulation/economic-analysis-plenty-unevenly.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://barrybecker4.org/programming-projects/economy-simulation/economy-analysis-AI-after-paycheck.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://barrybecker4.org/programming-projects/economy-simulation/economy-analysis-AI-btc.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://barrybecker4.org/programming-projects/Johns-game/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://barrybecker4.org/programming-projects/threejs-graph-demo/graph-demo.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://barrybecker4.org/movies/alien/props.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
     <loc>https://barrybecker4.org/school/math/pioneerMathLeague/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://barrybecker4.org/school/math/amsMathLeague/</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://barrybecker4.org/school/math/amsMathLeague/tests/testIndex.html</loc>
+    <loc>https://barrybecker4.org/school/math/pioneerMathLeague/mathLeaguePlan.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://barrybecker4.org/school/math/pioneerMathLeague/testTakingHints.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://barrybecker4.org/school/math/pioneerMathLeague/sampleProblems.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://barrybecker4.org/school/math/pioneerMathLeague/bonusProblems.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://barrybecker4.org/school/math/pioneerMathLeague/bonusProblemSolutions.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://barrybecker4.org/school/math/pioneerMathLeague/probabilityLecture.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://barrybecker4.org/school/math/pioneerMathLeague/glassTokenGameRules.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://barrybecker4.org/school/math/pioneerMathLeague/relevantQuotes.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://barrybecker4.org/school/math/pioneerMathLeague/summerMathLeagueVision.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://barrybecker4.org/school/math/amsMathLeague/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://barrybecker4.org/school/logan/logan_AP_analysis_2010-14.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://barrybecker4.org/school/mathSheet/mathSheet.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://barrybecker4.org/school/scratch_intro.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://barrybecker4.org/school/csc/career-day.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
   </url>
 </urlset>

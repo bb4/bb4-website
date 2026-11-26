@@ -40,7 +40,11 @@ jobs:
           cp -r source/html/barrybecker4 deploy-site
           cp robots.txt deploy-site/
           # Keep archived screenplays out of the live site even if reintroduced under source/
-          rm -f deploy-site/movies/alien/alien_screenplay*.html
+          find deploy-site/movies/alien -name 'alien_screenplay*.html' -delete 2>/dev/null || true
+          # Soft-redirect stubs so known screenplay URLs are not bare 404s in Search Console
+          python3 scripts/write_screenplay_redirect_stubs.py deploy-site
+          # Idempotent SEO safety net for any new HTML added without a local script run
+          python3 scripts/inject_canonicals.py deploy-site
           python3 scripts/inject_cloudflare_analytics.py deploy-site
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
