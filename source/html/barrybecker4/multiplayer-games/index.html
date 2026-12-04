@@ -408,6 +408,91 @@
   .glp-filter-status[hidden] { display: none; }
   .glp-cat { margin-bottom: 32px; scroll-margin-top: 72px; }
   .glp-cat[hidden], .glp-card[hidden] { display: none; }
+  
+  /* Hero strip */
+  .glp-hero-strip {
+    margin: 0 0 32px;
+    padding: 20px 24px;
+    background: linear-gradient(135deg, rgba(59, 130, 246, 0.15), rgba(96, 165, 250, 0.08));
+    border: 1px solid var(--game-accent);
+    border-radius: var(--radius-md);
+  }
+  .glp-hero-title {
+    margin: 0 0 16px;
+    font: 700 1.3rem var(--font-family-base);
+    color: var(--game-accent-soft);
+  }
+  .glp-hero-games {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+  }
+  .glp-hero-game {
+    text-decoration: none;
+    padding: 14px 16px;
+    background: var(--bg-panel-light);
+    border: 1px solid var(--border-medium);
+    border-radius: var(--radius-md);
+    transition: border-color 0.2s, background 0.2s;
+  }
+  .glp-hero-game:hover {
+    border-color: var(--game-accent-soft);
+    background: rgba(59, 130, 246, 0.1);
+  }
+  .glp-hero-game-title {
+    margin: 0 0 6px;
+    font: 700 1.05rem var(--font-family-base);
+    color: #f8fafc;
+  }
+  .glp-hero-game-hook {
+    margin: 0;
+    font: 0.88rem/1.4 var(--font-family-base);
+    color: #94a3b8;
+  }
+  
+  /* Game card with info link and play button */
+  .glp-card-actions {
+    padding: 0 12px 12px;
+    display: flex;
+    gap: 8px;
+  }
+  .glp-card-link-wrapper {
+    text-decoration: none;
+    color: inherit;
+    flex: 1;
+    min-width: 0;
+  }
+  .glp-card-info-link {
+    display: block;
+    padding: 7px 10px;
+    text-align: center;
+    font: 600 0.8rem var(--font-family-base);
+    color: var(--game-accent-soft);
+    border: 1px solid var(--border-medium);
+    border-radius: var(--radius-md);
+    text-decoration: none;
+    transition: border-color .2s, background .2s;
+  }
+  .glp-card-info-link:hover {
+    border-color: var(--game-accent-soft);
+    background: rgba(59, 130, 246, 0.08);
+  }
+  .glp-card-play-link {
+    display: block;
+    padding: 7px 14px;
+    text-align: center;
+    font: 600 0.8rem var(--font-family-base);
+    color: #0f172a;
+    background: var(--game-accent);
+    border: 1px solid var(--game-accent);
+    border-radius: var(--radius-md);
+    text-decoration: none;
+    transition: background .2s;
+    white-space: nowrap;
+  }
+  .glp-card-play-link:hover {
+    background: var(--game-accent-soft);
+  }
   .glp-filter-empty {
     margin: 0 0 28px; padding: 18px 16px;
     border: 1px dashed var(--border-medium); border-radius: var(--radius-md);
@@ -590,6 +675,25 @@
       <button type="button" id="filter-empty-clear">Clear filters</button>
     </div>
 
+    <!-- Hero games: Play tonight -->
+    <div class="glp-hero-strip">
+      <h2 class="glp-hero-title">Play tonight</h2>
+      <div class="glp-hero-games">
+        <a href="games/depths-and-dragons.html" class="glp-hero-game">
+          <div class="glp-hero-game-title">Depths & Dragons</div>
+          <p class="glp-hero-game-hook">Delve dungeons with an AI dungeon master</p>
+        </a>
+        <a href="games/fermi-showdown.html" class="glp-hero-game">
+          <div class="glp-hero-game-title">Fermi Showdown</div>
+          <p class="glp-hero-game-hook">Test your estimation skills in a party showdown</p>
+        </a>
+        <a href="games/warfront.html" class="glp-hero-game">
+          <div class="glp-hero-game-title">Warfront</div>
+          <p class="glp-hero-game-hook">Fast-paced real-time strategy battles</p>
+        </a>
+      </div>
+    </div>
+
     <div class="glp-cat" id="cat-arcade">
       <h2 class="glp-cat-title">Arcade Action</h2>
       <p class="glp-cat-blurb">
@@ -597,22 +701,29 @@
         tank combat, zero-g duels, and last-snake-standing survival.
       </p>
       <div class="glp-grid">
-        <a class="glp-card" href="https://tank-battle.barrybecker4.org/" data-tags="arcade mobile">
-          <div class="glp-card-img">
-            <img src="../images/games/tank-battle-bg.png" alt="Tank Battle multiplayer arcade combat game" width="460" height="180" loading="lazy" decoding="async">
-            <div class="glp-card-badges">
-              <span class="glp-badge players">2-6 players</span>
-              <span class="glp-badge mobile" title="Mobile friendly" aria-label="Mobile friendly">
-                <img src="../images/icons/mobile-friendly.svg" alt="" width="16" height="16">
-              </span>
+        <div class="glp-card" data-tags="arcade mobile">
+          <a href="games/tank-battle.html" class="glp-card-link-wrapper">
+            <div class="glp-card-img">
+              <img src="../images/games/tank-battle-bg.png" alt="Tank Battle multiplayer arcade combat game" width="460" height="180" loading="lazy" decoding="async">
+              <div class="glp-card-badges">
+                <span class="glp-badge players">2-6 players</span>
+                <span class="glp-badge mobile" title="Mobile friendly" aria-label="Mobile friendly">
+                  <img src="../images/icons/mobile-friendly.svg" alt="" width="16" height="16">
+                </span>
+              </div>
             </div>
+            <div class="glp-card-body">
+              <h3 class="glp-card-title">Tank Battle</h3>
+              <p class="glp-card-tag">Tank-on-tank combat, inspired by the old Atari Combat.</p>
+            </div>
+          </a>
+          <div class="glp-card-actions">
+            <a href="games/tank-battle.html" class="glp-card-info-link">Info</a>
+            <a href="https://tank-battle.barrybecker4.org/" class="glp-card-play-link">Play</a>
           </div>
-          <div class="glp-card-body">
-            <h3 class="glp-card-title">Tank Battle</h3>
-            <p class="glp-card-tag">Tank-on-tank combat, inspired by the old Atari Combat.</p>
-          </div>
-        </a>
-        <a class="glp-card" href="https://space-war.barrybecker4.org/" data-tags="arcade">
+        </div>
+        <div class="glp-card" data-tags="arcade">
+          <a href="games/space-war.html" class="glp-card-link-wrapper">
           <div class="glp-card-img">
             <img src="../images/games/space-war-bg.png" alt="Space War multiplayer zero-gravity duel game" width="460" height="180" loading="lazy" decoding="async">
             <div class="glp-card-badges">
@@ -624,7 +735,13 @@
             <p class="glp-card-tag">Duel in zero-g, inspired by Spacewar from the '80s.</p>
           </div>
         </a>
-        <a class="glp-card" href="https://snake.barrybecker4.org/" data-tags="arcade mobile">
+          <div class="glp-card-actions">
+            <a href="games/space-war.html" class="glp-card-info-link">Info</a>
+            <a href="https://space-war.barrybecker4.org/" class="glp-card-play-link">Play</a>
+          </div>
+        </div>
+        <div class="glp-card" data-tags="arcade mobile">
+          <a href="games/snake.html" class="glp-card-link-wrapper">
           <div class="glp-card-img">
             <img src="../images/games/snake-bg.png" alt="Snake multiplayer arcade survival game" width="460" height="180" loading="lazy" decoding="async">
             <div class="glp-card-badges">
@@ -639,7 +756,13 @@
             <p class="glp-card-tag">Eat, grow, and be the last snake alive.</p>
           </div>
         </a>
-        <a class="glp-card" href="https://web-hockey.barrybecker4.org/" data-tags="arcade mobile">
+          <div class="glp-card-actions">
+            <a href="games/snake.html" class="glp-card-info-link">Info</a>
+            <a href="https://snake.barrybecker4.org/" class="glp-card-play-link">Play</a>
+          </div>
+        </div>
+        <div class="glp-card" data-tags="arcade mobile">
+          <a href="games/web-hockey.html" class="glp-card-link-wrapper">
           <div class="glp-card-img">
             <img src="../images/games/web-hockey-bg.png" alt="Like air-hockey, but online and with multiple players" width="460" height="180" loading="lazy" decoding="async">
             <div class="glp-card-badges">
@@ -654,7 +777,13 @@
             <p class="glp-card-tag">Fast multiplayer puck battles. A digital form of air-hocky.</p>
           </div>
         </a>
-        <a class="glp-card" href="https://splash.barrybecker4.org/" data-tags="arcade mobile">
+          <div class="glp-card-actions">
+            <a href="games/web-hockey.html" class="glp-card-info-link">Info</a>
+            <a href="https://web-hockey.barrybecker4.org/" class="glp-card-play-link">Play</a>
+          </div>
+        </div>
+        <div class="glp-card" data-tags="arcade mobile">
+          <a href="games/splash.html" class="glp-card-link-wrapper">
           <div class="glp-card-img">
             <img src="../images/games/splash-bg.png" alt="A completely original game where you try to direct opponent liquid into your hole" width="460" height="180" loading="lazy" decoding="async">
             <div class="glp-card-badges">
@@ -669,6 +798,11 @@
             <p class="glp-card-tag">Direct splashy flows.</p>
           </div>
         </a>
+          <div class="glp-card-actions">
+            <a href="games/splash.html" class="glp-card-info-link">Info</a>
+            <a href="https://splash.barrybecker4.org/" class="glp-card-play-link">Play</a>
+          </div>
+        </div>
       </div>
     </div>
 
@@ -679,7 +813,8 @@
         faction warfare, and a grand strategy simulation about humanity’s future.
       </p>
       <div class="glp-grid">
-        <a class="glp-card" href="https://galactic-conflict.barrybecker4.org/" data-tags="strategy rts">
+        <div class="glp-card" data-tags="strategy rts">
+          <a href="games/galactic-conflict.html" class="glp-card-link-wrapper">
           <div class="glp-card-img">
             <img src="../images/games/galactic-conflict-bg.png" alt="Galactic Conflict multiplayer browser strategy game" width="460" height="180" loading="lazy" decoding="async">
             <div class="glp-card-badges">
@@ -691,7 +826,13 @@
             <p class="glp-card-tag">Command a fleet and battle for the planets in real time.</p>
           </div>
         </a>
-        <a class="glp-card" href="https://world-conflict.barrybecker4.org/" data-tags="strategy">
+          <div class="glp-card-actions">
+            <a href="games/galactic-conflict.html" class="glp-card-info-link">Info</a>
+            <a href="https://galactic-conflict.barrybecker4.org/" class="glp-card-play-link">Play</a>
+          </div>
+        </div>
+        <div class="glp-card" data-tags="strategy">
+          <a href="games/world-conflict.html" class="glp-card-link-wrapper">
           <div class="glp-card-img">
             <img src="../images/games/world-conflict-bg.png" alt="World Conflict turn-based multiplayer conquest game" width="460" height="180" loading="lazy" decoding="async">
             <div class="glp-card-badges">
@@ -703,7 +844,13 @@
             <p class="glp-card-tag">A turn-based, Risk-like game of conquest.</p>
           </div>
         </a>
-        <a class="glp-card" href="https://warfront.barrybecker4.org/" data-tags="strategy rts">
+          <div class="glp-card-actions">
+            <a href="games/world-conflict.html" class="glp-card-info-link">Info</a>
+            <a href="https://world-conflict.barrybecker4.org/" class="glp-card-play-link">Play</a>
+          </div>
+        </div>
+        <div class="glp-card" data-tags="strategy rts">
+          <a href="games/warfront.html" class="glp-card-link-wrapper">
           <div class="glp-card-img">
             <img src="../images/games/warfront-bg.png" alt="Warfront real-time multiplayer strategy game" width="460" height="180" loading="lazy" decoding="async">
             <div class="glp-card-badges">
@@ -715,8 +862,13 @@
             <p class="glp-card-tag">A fast-paced real-time strategy game of battling factions.</p>
           </div>
         </a>
+          <div class="glp-card-actions">
+            <a href="games/warfront.html" class="glp-card-info-link">Info</a>
+            <a href="https://warfront.barrybecker4.org/" class="glp-card-play-link">Play</a>
+          </div>
+        </div>
         <div class="glp-card" data-tags="strategy rts rpg">
-          <a class="glp-card-link" href="https://into-the-singularity.barrybecker4.org/">
+          <a href="games/into-the-singularity.html" class="glp-card-link-wrapper">
             <div class="glp-card-img">
               <img src="../images/games/into-the-singularity-bg.png" alt="Into the Singularity grand strategy multiplayer simulation" width="460" height="180" loading="lazy" decoding="async">
               <span class="glp-badge warn">Discord + itch.io</span>
@@ -733,6 +885,10 @@
             Also a novel —
             <a href="https://www.amazon.com/dp/B0HLW7GZF6">get it on Amazon</a>
           </p>
+          <div class="glp-card-actions">
+            <a href="games/into-the-singularity.html" class="glp-card-info-link">Info</a>
+            <a href="https://into-the-singularity.barrybecker4.org/" class="glp-card-play-link">Play</a>
+          </div>
         </div>
       </div>
     </div>
@@ -744,7 +900,8 @@
         quantum tic-tac-toe, a Capablanca–Shogi chess hybrid, and a neon word game.
       </p>
       <div class="glp-grid">
-        <a class="glp-card" href="https://galactopoly.barrybecker4.org/" data-tags="board party">
+        <div class="glp-card" data-tags="board party">
+          <a href="games/galactopoly.html" class="glp-card-link-wrapper">
           <div class="glp-card-img">
             <img src="../images/games/galactopoly-bg.png" alt="Galactopoly galaxy-themed multiplayer board game" width="460" height="180" loading="lazy" decoding="async">
             <div class="glp-card-badges">
@@ -756,7 +913,13 @@
             <p class="glp-card-tag">That old family favorite, reimagined with a galaxy theme.</p>
           </div>
         </a>
-        <a class="glp-card" href="https://quantum-tic-tac-toe.barrybecker4.org/" data-tags="board puzzle two-player mobile">
+          <div class="glp-card-actions">
+            <a href="games/galactopoly.html" class="glp-card-info-link">Info</a>
+            <a href="https://galactopoly.barrybecker4.org/" class="glp-card-play-link">Play</a>
+          </div>
+        </div>
+        <div class="glp-card" data-tags="board puzzle two-player mobile">
+          <a href="games/quantum-tic-tac-toe.html" class="glp-card-link-wrapper">
           <div class="glp-card-img">
             <img src="../images/games/quantum-tic-tac-toe-bg.png" alt="Quantum Tic-tac-toe multiplayer browser board game" width="460" height="180" loading="lazy" decoding="async">
             <div class="glp-card-badges">
@@ -771,7 +934,13 @@
             <p class="glp-card-tag">A mind-bending quantum take on tic-tac-toe.</p>
           </div>
         </a>
-        <a class="glp-card" href="https://capablanca-shogi.barrybecker4.org/" data-tags="board two-player mobile">
+          <div class="glp-card-actions">
+            <a href="games/quantum-tic-tac-toe.html" class="glp-card-info-link">Info</a>
+            <a href="https://quantum-tic-tac-toe.barrybecker4.org/" class="glp-card-play-link">Play</a>
+          </div>
+        </div>
+        <div class="glp-card" data-tags="board two-player mobile">
+          <a href="games/capablanca-shogi.html" class="glp-card-link-wrapper">
           <div class="glp-card-img">
             <img src="../images/games/capablanca-shogi-bg.png" alt="Capablanca Shogi Chess multiplayer browser chess variant" width="460" height="180" loading="lazy" decoding="async">
             <div class="glp-card-badges">
@@ -786,7 +955,13 @@
             <p class="glp-card-tag">A merge of Shogi with traditional Capablanca chess.</p>
           </div>
         </a>
-        <a class="glp-card" href="https://babble.barrybecker4.org/" data-tags="board party puzzle">
+          <div class="glp-card-actions">
+            <a href="games/capablanca-shogi.html" class="glp-card-info-link">Info</a>
+            <a href="https://capablanca-shogi.barrybecker4.org/" class="glp-card-play-link">Play</a>
+          </div>
+        </div>
+        <div class="glp-card" data-tags="board party puzzle">
+          <a href="games/babble.html" class="glp-card-link-wrapper">
           <div class="glp-card-img">
             <img src="../images/games/babble-bg.png" alt="Babble multiplayer Scrabble-inspired word game" width="460" height="180" loading="lazy" decoding="async">
             <div class="glp-card-badges">
@@ -798,7 +973,13 @@
             <p class="glp-card-tag">A Scrabble-inspired word game with neon tiles.</p>
           </div>
         </a>
-        <a class="glp-card" href="https://barricade.barrybecker4.org/" data-tags="board two-player">
+          <div class="glp-card-actions">
+            <a href="games/babble.html" class="glp-card-info-link">Info</a>
+            <a href="https://babble.barrybecker4.org/" class="glp-card-play-link">Play</a>
+          </div>
+        </div>
+        <div class="glp-card" data-tags="board two-player">
+          <a href="games/barricade.html" class="glp-card-link-wrapper">
           <div class="glp-card-img">
             <img src="../images/games/barricade-bg.png" alt="Barricade two-player race with pawns and walls" width="460" height="180" loading="lazy" decoding="async">
             <div class="glp-card-badges">
@@ -810,6 +991,11 @@
             <p class="glp-card-tag">Race two pawns onto the other home. Then drop a wall.</p>
           </div>
         </a>
+          <div class="glp-card-actions">
+            <a href="games/barricade.html" class="glp-card-info-link">Info</a>
+            <a href="https://barricade.barrybecker4.org/" class="glp-card-play-link">Play</a>
+          </div>
+        </div>
       </div>
     </div>
 
@@ -820,7 +1006,8 @@
         collaborative or competitive Sudoku, and a Set-like pattern matcher.
       </p>
       <div class="glp-grid">
-        <a class="glp-card" href="https://fermi-showdown.barrybecker4.org/" data-tags="party puzzle">
+        <div class="glp-card" data-tags="party puzzle">
+          <a href="games/fermi-showdown.html" class="glp-card-link-wrapper">
           <div class="glp-card-img">
             <img src="../images/games/fermi-showdown-bg.png" alt="Fermi Showdown multiplayer estimation party game" width="460" height="180" loading="lazy" decoding="async">
             <div class="glp-card-badges">
@@ -832,7 +1019,13 @@
             <p class="glp-card-tag">Test your estimation skills against others.</p>
           </div>
         </a>
-        <a class="glp-card" href="https://word-shake.barrybecker4.org/" data-tags="party puzzle mobile">
+          <div class="glp-card-actions">
+            <a href="games/fermi-showdown.html" class="glp-card-info-link">Info</a>
+            <a href="https://fermi-showdown.barrybecker4.org/" class="glp-card-play-link">Play</a>
+          </div>
+        </div>
+        <div class="glp-card" data-tags="party puzzle mobile">
+          <a href="games/word-shake.html" class="glp-card-link-wrapper">
           <div class="glp-card-img">
             <img src="../images/games/boggle-bg.png" alt="Word Shake multiplayer word search browser game" width="460" height="180" loading="lazy" decoding="async">
             <div class="glp-card-badges">
@@ -847,7 +1040,13 @@
             <p class="glp-card-tag">A multiplayer word search game.</p>
           </div>
         </a>
-        <a class="glp-card" href="https://sudoku-race.barrybecker4.org/" data-tags="party puzzle mobile">
+          <div class="glp-card-actions">
+            <a href="games/word-shake.html" class="glp-card-info-link">Info</a>
+            <a href="https://word-shake.barrybecker4.org/" class="glp-card-play-link">Play</a>
+          </div>
+        </div>
+        <div class="glp-card" data-tags="party puzzle mobile">
+          <a href="games/sudoku-race.html" class="glp-card-link-wrapper">
           <div class="glp-card-img">
             <img src="../images/games/sudoku-race-bg.png" alt="Sudoku-race multiplayer Sudoku puzzle game" width="460" height="180" loading="lazy" decoding="async">
             <div class="glp-card-badges">
@@ -862,7 +1061,13 @@
             <p class="glp-card-tag">Collaborative or competitive Sudoku puzzles.</p>
           </div>
         </a>
-        <a class="glp-card" href="https://matchwise.barrybecker4.org/" data-tags="party puzzle mobile">
+          <div class="glp-card-actions">
+            <a href="games/sudoku-race.html" class="glp-card-info-link">Info</a>
+            <a href="https://sudoku-race.barrybecker4.org/" class="glp-card-play-link">Play</a>
+          </div>
+        </div>
+        <div class="glp-card" data-tags="party puzzle mobile">
+          <a href="games/matchwise.html" class="glp-card-link-wrapper">
           <div class="glp-card-img">
             <img src="../images/games/matchwise-bg.png" alt="Matchwise multiplayer pattern matching puzzle game" width="460" height="180" loading="lazy" decoding="async">
             <div class="glp-card-badges">
@@ -877,7 +1082,13 @@
             <p class="glp-card-tag">Find triples where every trait is all the same or all different.</p>
           </div>
         </a>
-        <a class="glp-card" href="https://code-cracker.barrybecker4.org/" data-tags="party puzzle mobile">
+          <div class="glp-card-actions">
+            <a href="games/matchwise.html" class="glp-card-info-link">Info</a>
+            <a href="https://matchwise.barrybecker4.org/" class="glp-card-play-link">Play</a>
+          </div>
+        </div>
+        <div class="glp-card" data-tags="party puzzle mobile">
+          <a href="games/code-cracker.html" class="glp-card-link-wrapper">
           <div class="glp-card-img">
             <img src="../images/games/code-cracker-bg.png" alt="Multiplayer Code Cracking game" width="460" height="180" loading="lazy" decoding="async">
             <div class="glp-card-badges">
@@ -892,6 +1103,11 @@
             <p class="glp-card-tag">A multiplayer code cracking game. Similar to Mastermind.</p>
           </div>
         </a>
+          <div class="glp-card-actions">
+            <a href="games/code-cracker.html" class="glp-card-info-link">Info</a>
+            <a href="https://code-cracker.barrybecker4.org/" class="glp-card-play-link">Play</a>
+          </div>
+        </div>
       </div>
     </div>
 
@@ -901,7 +1117,8 @@
         Cooperative storytelling with friends: explore a fifth-edition-style dungeon guided by an AI dungeon master.
       </p>
       <div class="glp-grid">
-        <a class="glp-card" href="https://depths-and-dragons.barrybecker4.org/" data-tags="rpg">
+        <div class="glp-card" data-tags="rpg">
+          <a href="games/depths-and-dragons.html" class="glp-card-link-wrapper">
           <div class="glp-card-img">
             <img src="../images/games/depths-and-dragons-bg.png" alt="Depths and Dragons multiplayer AI dungeon master RPG" width="460" height="180" loading="lazy" decoding="async">
             <div class="glp-card-badges">
@@ -913,7 +1130,13 @@
             <p class="glp-card-tag">Delve a 5e dungeon together with an AI dungeon master.</p>
           </div>
         </a>
-        <a class="glp-card" href="https://mastery-quest.barrybecker4.org/" data-tags="rpg">
+          <div class="glp-card-actions">
+            <a href="games/depths-and-dragons.html" class="glp-card-info-link">Info</a>
+            <a href="https://depths-and-dragons.barrybecker4.org/" class="glp-card-play-link">Play</a>
+          </div>
+        </div>
+        <div class="glp-card" data-tags="rpg">
+          <a href="games/mastery-quest.html" class="glp-card-link-wrapper">
           <div class="glp-card-img">
             <img src="../images/games/mastery-quest-bg.png" alt="Classroom simulation with AI tutor" width="460" height="180" loading="lazy" decoding="async">
             <div class="glp-card-badges">
@@ -925,6 +1148,11 @@
             <p class="glp-card-tag">Create a classroom for any topic and have an AI be the teacher.</p>
           </div>
         </a>
+          <div class="glp-card-actions">
+            <a href="games/mastery-quest.html" class="glp-card-info-link">Info</a>
+            <a href="https://mastery-quest.barrybecker4.org/" class="glp-card-play-link">Play</a>
+          </div>
+        </div>
       </div>
     </div>
 
