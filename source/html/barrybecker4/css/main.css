@@ -212,6 +212,21 @@ body {
   background-color: var(--link-hover-color);
 }
 
+/* bb4.css a:link / a:visited / a:hover outrank a single class, so the
+   green button label was the same color as the button until hover. */
+a.play-cta:link,
+a.play-cta:visited,
+a.play-cta:hover,
+a.play-cta:active,
+a.play-cta:visited:hover {
+  color: #fff;
+  text-decoration: none;
+}
+
+.hero-image {
+  display: block;
+}
+
 .games-footer {
   margin-top: var(--spacing-lg);
   margin-right: 40px;
