@@ -337,6 +337,9 @@
     font: 0.8rem/1.5 var(--font-family-base); color: #64748b;
     display: flex; align-items: center; gap: 8px;
   }
+  .glp-footnote a {
+    color: var(--game-accent-soft); text-decoration: underline;
+  }
   .glp-footnote .glp-badge.mobile { position: static; flex: none; }
   .glp-actions { margin-top: 24px; display: flex; flex-direction: column; gap: 8px; }
   .glp-btn {
@@ -635,6 +638,7 @@
     <div class="glp-actions">
       <a class="glp-btn" href="https://www.youtube.com/@BarryBecker4">YouTube channel</a>
       <a class="glp-btn" href="https://usage-stats.barrybecker4.org/">Usage stats</a>
+      <a class="glp-btn" href="https://github.com/barrybecker4/svelte-world-conflict">Source code</a>
     </div>
   </div>
 
@@ -1207,7 +1211,7 @@
       </details>
       <details>
         <summary>What technology are these built with?</summary>
-        <p>They are built with Svelte and hosted on Cloudflare. Real-time and turn-based multiplayer are handled in the browser over the network.</p>
+        <p>They are built with Svelte and hosted on Cloudflare. Real-time and turn-based multiplayer are handled in the browser over the network. The source is available on <a href="https://github.com/barrybecker4/svelte-world-conflict">GitHub</a> under AGPL-3.0.</p>
       </details>
       <details>
         <summary>Where can I see trailers or usage stats?</summary>
@@ -1220,6 +1224,9 @@
         <img src="../images/icons/mobile-friendly.svg" alt="" width="16" height="16">
       </span>
       <span>Mobile friendly. These games play particularly well on phones; all games still work on any device.</span>
+    </p>
+    <p class="glp-footnote">
+      <span>Source code: <a href="https://github.com/barrybecker4/svelte-world-conflict">github.com/barrybecker4/svelte-world-conflict</a> (AGPL-3.0).</span>
     </p>
   </div>
 </div>
