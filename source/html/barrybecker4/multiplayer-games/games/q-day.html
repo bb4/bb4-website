@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Q-Day – Post-Quantum Signatures Teaching Game</title>
-<meta name="description" content="Q-Day is a multiplayer teaching game about post-quantum signatures. Solo campaign, lab, practice, or co-op—migrate wallets before the quantum clock runs out.">
+<meta name="description" content="Q-Day is a browser teaching game about post-quantum signatures. Play an eight-level campaign, lab, solo practice, or co-op, and migrate fictional wallets before the quantum clock runs out.">
 <link rel="canonical" href="https://barrybecker4.org/multiplayer-games/games/q-day.html">
 <link rel="stylesheet" href="../../css/bb4.css">
 <link rel="stylesheet" href="../../css/main.css">
@@ -16,6 +16,7 @@
   .game-info dt { font-weight: bold; color: #4f711f; margin-top: 0.5rem; }
   .game-info dd { margin-left: 0; margin-bottom: 0.5rem; }
   .note-box { background-color: #fff3cd; border: 1px solid #ffc107; border-radius: 5px; padding: 1rem; margin: 1.5rem 0; color: #856404; }
+  .proposal-box { background-color: #eef6fb; border: 1px solid #336699; border-radius: 5px; padding: 1rem 1.5rem; margin: 1.5rem 0; }
   .faq-section { margin: 2rem 0; }
   .faq-section h2 { color: #4f711f; border-bottom: 2px solid #4f711f; padding-bottom: 0.5rem; }
   .faq-item { margin: 1.5rem 0; }
@@ -27,61 +28,134 @@
   <p><a href="../" class="back-link">← Back to All Games</a></p>
 
   <h1>Q-Day</h1>
-  <p class="games-hero__tagline">Migrate wallets to post-quantum signatures before the quantum clock runs out</p>
+  <p class="games-hero__tagline">Learn post-quantum signatures before the quantum clock runs out</p>
 
-  <a href="https://q-day.pages.dev/" class="play-cta">Play Q-Day</a>
+  <a href="https://q-day.barrybecker4.org/" class="play-cta">Play Q-Day</a>
 
   <img src="../../images/games/q-day-bg.png" alt="Q-Day game screenshot" class="hero-image">
 
   <div class="note-box">
-    Everything in Q-Day is a <strong>toy</strong>: tiny parameters, breakable on purpose.
+    Everything in Q-Day is a <strong>TOY</strong>: tiny parameters, breakable on purpose.
     Never treat these demos as secure cryptography. No real keys or secrets are used.
   </div>
 
   <section>
     <h2>About the Game</h2>
     <p>
-      Q-Day teaches how post-quantum <strong>signatures</strong> work—not encryption.
-      A signature proves you approved a message so nobody else can spend coins they do not own.
-      Explore four schemes (SLH-DSA / SPHINCS+, SHRINCS, ML-DSA / Dilithium, and Falcon)
-      and see the trade-offs each one makes.
+      Q-Day teaches how post-quantum <strong>signatures</strong> work. A signature proves you
+      approved a message so nobody else can spend coins they do not own. The attacker’s goal
+      is a forgery. Today’s Schnorr signatures are the baseline. You then explore four schemes
+      (SLH-DSA / SPHINCS+, SHRINCS, ML-DSA / Dilithium, and Falcon / FN-DSA) and see the
+      size, state, and implementation trade-offs each one makes.
     </p>
     <p>
-      In co-op <em>Migrate Before Q-Day</em>, you and your teammates protect a shared portfolio.
-      Win by migrating enough value to post-quantum schemes before time or quantum pressure ends the run.
-      Solo campaign, lab, and offline practice modes are also available.
+      Four modes share the same toy crypto. <strong>Campaign</strong> is eight short solo levels.
+      <strong>Lab</strong> is free-play dials. <strong>Practice</strong> is solo
+      <em>Migrate Before Q-Day</em>. <strong>Lobby co-op</strong> is that same race with teammates
+      or AI. Five fictional wallets start on Schnorr. Win by saving at least half the starting
+      value before the quantum clock ends the run.
+    </p>
+    <p>
+      The quantum clock is a teaching deadline. A NIST standard does not change Bitcoin, and
+      the four migration options in the game are toy choices.
     </p>
   </section>
 
   <dl class="game-info">
     <dt>Players</dt>
-    <dd>1–4 players (solo campaign, or co-op with 2–4)</dd>
+    <dd>1–4 players (Campaign, Lab, and Practice are solo; Lobby co-op is 2–4)</dd>
     <dt>Game Type</dt>
     <dd>Strategy, Educational, Puzzle</dd>
     <dt>Platform</dt>
     <dd>Web browser (desktop or mobile)</dd>
+    <dt>Account</dt>
+    <dd>Guests can always play. An optional free account keeps your display name across games.</dd>
   </dl>
 
   <section>
     <h2>How to Play</h2>
     <h3>Getting Started</h3>
     <p>
-      Click the "Play" button above to visit the game. Enter your name, then choose a mode:
-      Campaign, Lab, Practice (offline with AI), or Lobby co-op with friends.
+      Click Play above. Guests can start immediately. From Home, open <strong>Create game</strong>
+      to pick Campaign, Practice, Lab, or Lobby co-op. Use <strong>How to play</strong> in the
+      game for the in-app cards.
     </p>
 
-    <h3>Gameplay</h3>
+    <h3>Campaign</h3>
     <p>
-      See the in-game How to Play for scheme cards, wallet archetypes, and epoch rules.
-      All crypto on screen is labeled TOY so the teaching stays honest.
+      Eight solo levels walk from Schnorr’s quantum problem through hash ladders, Merkle trees,
+      SLH-DSA, SHRINCS tickets, ML-DSA rejection sampling, Falcon lattices, and a final
+      compare-and-choose. Each level has an intro, a hands-on task, an optional attacker round,
+      a trade-off summary, and a short quiz. Progress and stars stay in this browser.
     </p>
+
+    <h3>Lab and Practice</h3>
+    <p>
+      The Lab is the same widgets without a timer: sign, run attackers, turn toy dials, and
+      compare real byte sizes. Practice is Migrate Before Q-Day offline. Pick Easy, Standard,
+      or Hard, optionally set a seed, or watch an all-AI demo.
+    </p>
+
+    <h3>Migrate Before Q-Day</h3>
+    <p>
+      Protect a shared portfolio of five Schnorr wallets. Choose a scheme that fits the wallet:
+      a cold vault can afford a large signature; a payment channel wants a small one. Choosing
+      a scheme only <strong>plans</strong> the move. Click <strong>Migrate</strong> to spend the
+      toy block-byte budget. Mark Ready when you are done with the epoch.
+    </p>
+    <p>
+      Easy has no migration cap. Standard and Hard allow one migration per epoch. Hard starts
+      one wallet losing value on the first tick. As the quantum meter fills, illustrative
+      warning signs appear. They teach what to watch for and do not change the score.
+    </p>
+    <p>
+      Lobby co-op uses role seats: Hardware Lead, Node Operator, Security Researcher, and
+      Wallet Owner. Anyone can still plan and migrate. Claim a wallet and send preset pings
+      to coordinate. Empty seats can be filled with AI.
+    </p>
+  </section>
+
+  <section>
+    <h2>Bitcoin Context</h2>
+    <p>
+      The game asks three practical questions: who can see the public key, what signing costs,
+      and who can still spend after a migration. Lessons are labeled as active rules, proposals,
+      or TOY. A fresh Taproot payment already shows a public key. Two payments to one P2WPKH
+      address stay hashed until a spend is broadcast, and that spend can expose the unused
+      payment as well.
+    </p>
+    <p>
+      Draft BIP 360’s P2MR output commits to a script tree. That can limit long exposure.
+      A spend can still reveal a classical key, and a post-quantum signature would need
+      separate rules. Draft BIP 361 and Hourglass discuss later restrictions on old spends.
+      Those ideas remain proposals.
+    </p>
+
+    <div class="proposal-box">
+      <h3>Current proposed migration plan: Waystone</h3>
+      <p>
+        The current proposed migration plan is
+        <a href="https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789">Waystone: Bitcoin cryptography upgrade proposal</a>.
+        It would add a P2MR output type whose keys can be secp521r1 (P-521) Schnorr,
+        hash-based SHRINCS, or hybrids of those schemes, optionally combined with today’s
+        secp256k1. Standalone secp256k1 is omitted from that output type. Tripwire and
+        automatic disabling were dropped from this revision. Authors also hesitate to
+        commit Bitcoin to lattice schemes such as ML-DSA or Falcon on this timeline.
+      </p>
+      <p>
+        Waystone is a forum proposal. It does not set a Bitcoin activation date, and it is
+        separate from the toy schemes you migrate to in the game.
+      </p>
+    </div>
   </section>
 
   <section>
     <h2>How to Invite Friends</h2>
     <p>
-      Create a Lobby co-op room, then share the waiting-room link so teammates can join.
-      You can also fill open seats with AI if you want a mixed human/AI team.
+      Create a Lobby co-op room, then share the 4-character room code or the waiting-room
+      link. Friends can paste the code into <strong>Room code</strong> on the home screen
+      and click <strong>Find room</strong>. You can also fill open seats with AI if you want
+      a mixed human/AI team.
     </p>
   </section>
 
@@ -90,34 +164,49 @@
     <div class="faq-item">
       <h3>Is this real cryptography?</h3>
       <p>
-        No. Parameters are deliberately tiny so you can break the toys and learn the ideas.
-        Real post-quantum schemes use much larger sizes.
+        These demos use deliberately tiny parameters so you can break the toys and learn the
+        ideas. Real post-quantum schemes use much larger sizes. The Lab and scheme cards show
+        real reference byte sizes next to the toy figures.
       </p>
     </div>
     <div class="faq-item">
       <h3>Signatures or encryption?</h3>
       <p>
-        Signatures only. The attacker’s goal is a forgery (spending coins they do not own),
-        not reading a message.
+        Signatures. The lesson is whether someone can forge a spend of coins they do not own.
       </p>
     </div>
     <div class="faq-item">
       <h3>Can I play alone?</h3>
       <p>
-        Yes. Campaign and Lab are solo. Practice runs Migrate Before Q-Day offline with AI teammates.
-        Lobby co-op is for 2–4 players (humans and/or AI).
+        Yes. Campaign, Lab, and Practice are solo. Practice runs Migrate Before Q-Day offline.
+        Lobby co-op is for 2–4 players, humans and/or AI.
       </p>
     </div>
     <div class="faq-item">
       <h3>What schemes are covered?</h3>
       <p>
-        SLH-DSA (SPHINCS+), SHRINCS, ML-DSA (Dilithium), and Falcon (FN-DSA),
-        with today’s Schnorr/ECDSA as the baseline everyone is trying to replace.
+        SLH-DSA (SPHINCS+), SHRINCS, ML-DSA (Dilithium), and Falcon (FN-DSA), with today’s
+        Schnorr as the baseline. SHRINCS is a draft Bitcoin design. The NIST lattice schemes
+        are teaching comparisons; Waystone’s current proposal does not add them to Bitcoin.
+      </p>
+    </div>
+    <div class="faq-item">
+      <h3>Does winning mean Bitcoin has upgraded?</h3>
+      <p>
+        The game is a teaching toy with fictional wallets. Saving half the portfolio is a
+        win condition for the run. Real migration depends on Bitcoin rules, wallet software,
+        and owners moving coins.
+      </p>
+    </div>
+    <div class="faq-item">
+      <h3>Do I need an account?</h3>
+      <p>
+        Guests can always play. An optional free account keeps your display name across games.
       </p>
     </div>
   </section>
 
-  <a href="https://q-day.pages.dev/" class="play-cta">Play Now</a>
+  <a href="https://q-day.barrybecker4.org/" class="play-cta">Play Now</a>
 
   <p><a href="../" class="back-link">← Back to All Games</a></p>
 
