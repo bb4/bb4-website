@@ -1,6 +1,6 @@
 # bb4-website
 
-This repository contains the content for [http://barrybecker4.org](http://barrybecker4.org). 
+This repository contains the content for [https://barrybecker4.org](https://barrybecker4.org). 
 
 ## Steps to deploy (using Github Pages)
 

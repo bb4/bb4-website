@@ -66,6 +66,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://barrybecker4.org/personal/photos.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
     <loc>https://barrybecker4.org/personal/shannas_pearls.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
@@ -104,6 +109,11 @@
     <loc>https://barrybecker4.org/interests/puzzles/puzzles.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://barrybecker4.org/interests/puzzles/puzzle_answers.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://barrybecker4.org/interests/aikido/aikido_index.html</loc>
@@ -277,6 +287,16 @@
   </url>
   <url>
     <loc>https://barrybecker4.org/multiplayer-games/games/mastery-quest.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://barrybecker4.org/multiplayer-games/games/q-day.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://barrybecker4.org/multiplayer-games/games/ethics-check.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
