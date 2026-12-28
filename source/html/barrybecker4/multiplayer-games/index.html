@@ -484,47 +484,6 @@
   .glp-cat { margin-bottom: 32px; scroll-margin-top: 72px; }
   .glp-cat[hidden], .glp-card[hidden] { display: none; }
   
-  /* Hero strip */
-  .glp-hero-strip {
-    margin: 0 0 32px;
-    padding: 20px 24px;
-    background: linear-gradient(135deg, rgba(59, 130, 246, 0.15), rgba(96, 165, 250, 0.08));
-    border: 1px solid var(--game-accent);
-    border-radius: var(--radius-md);
-  }
-  .glp-hero-title {
-    margin: 0 0 16px;
-    font: 700 1.3rem var(--font-family-base);
-    color: var(--game-accent-soft);
-  }
-  .glp-hero-games {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-    gap: 16px;
-  }
-  .glp-hero-game {
-    text-decoration: none;
-    padding: 14px 16px;
-    background: var(--bg-panel-light);
-    border: 1px solid var(--border-medium);
-    border-radius: var(--radius-md);
-    transition: border-color 0.2s, background 0.2s;
-  }
-  .glp-hero-game:hover {
-    border-color: var(--game-accent-soft);
-    background: rgba(59, 130, 246, 0.1);
-  }
-  .glp-hero-game-title {
-    margin: 0 0 6px;
-    font: 700 1.05rem var(--font-family-base);
-    color: #f8fafc;
-  }
-  .glp-hero-game-hook {
-    margin: 0;
-    font: 0.88rem/1.4 var(--font-family-base);
-    color: #94a3b8;
-  }
-  
   /* Game card with info link and play button */
   .glp-card-actions {
     padding: 0 12px 12px;
@@ -749,25 +708,6 @@
     <div class="glp-filter-empty" id="filter-empty" hidden>
       No games match those filters.
       <button type="button" id="filter-empty-clear">Clear filters</button>
-    </div>
-
-    <!-- Hero games: Play tonight -->
-    <div class="glp-hero-strip">
-      <h2 class="glp-hero-title">Play tonight</h2>
-      <div class="glp-hero-games">
-        <a href="games/depths-and-dragons.html" class="glp-hero-game">
-          <div class="glp-hero-game-title">Depths & Dragons</div>
-          <p class="glp-hero-game-hook">Delve dungeons with an AI dungeon master</p>
-        </a>
-        <a href="games/fermi-showdown.html" class="glp-hero-game">
-          <div class="glp-hero-game-title">Fermi Showdown</div>
-          <p class="glp-hero-game-hook">Test your estimation skills in a party showdown</p>
-        </a>
-        <a href="games/warfront.html" class="glp-hero-game">
-          <div class="glp-hero-game-title">Warfront</div>
-          <p class="glp-hero-game-hook">Fast-paced real-time strategy battles</p>
-        </a>
-      </div>
     </div>
 
     <div class="glp-cat" id="cat-arcade">
