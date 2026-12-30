@@ -1,73 +1,14 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <link rel="canonical" href="https://barrybecker4.org/programming-projects/go-score-estimator/">
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#5B3A18" />
-    <meta name="mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-    <meta name="apple-mobile-web-app-title" content="Go Score" />
-    <link rel="manifest" href="./manifest.webmanifest" />
-    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
-    <link rel="icon" href="./favicon.png" type="image/png" sizes="32x32" />
-    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
-    <link href="./_app/immutable/entry/start.CUexSflg.js" rel="modulepreload">
-		<link href="./_app/immutable/entry/payload.DSmR2FwN.js" rel="modulepreload">
-		<link href="./_app/immutable/chunks/CRzLMJPS.js" rel="modulepreload">
-		<link href="./_app/immutable/chunks/Tk-yQZdk.js" rel="modulepreload">
-		<link href="./_app/immutable/chunks/htnW154T.js" rel="modulepreload">
-		<link href="./_app/immutable/chunks/DWgBHGlU.js" rel="modulepreload">
-		<link href="./_app/immutable/entry/app.DC_bYnKm.js" rel="modulepreload">
-		<link href="./_app/immutable/nodes/0.CmIZyRFv.js" rel="modulepreload">
-		<link href="./_app/immutable/chunks/COiEfhsA.js" rel="modulepreload">
-		<link href="./_app/immutable/nodes/2.D_DRBPWd.js" rel="modulepreload">
-		<!--12qhfyh--><link rel="preconnect" href="https://fonts.googleapis.com"/> <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"/> <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/><!----><!--1uha8ag--><meta name="description" content="Photograph a Go board, correct the position, and show the score."/><!----><title>Go Score Estimator</title>
-		<link href="./_app/immutable/assets/0.DaVshbZs.css" rel="stylesheet">
-		<link href="./_app/immutable/assets/2.Ca_o2MJn.css" rel="stylesheet">
-  </head>
-  <body data-sveltekit-preload-data="hover">
-    <div style="display: contents"><!--[--><!--[--><!--[0--><!--[--><!--[--><!--[-1--><!--[--><!--[-1--><!--]--><!----> <div class="shell svelte-whg6dh"><div class="panel svelte-whg6dh"><header class="top svelte-whg6dh"><h1 class="svelte-whg6dh">Go Score Estimator</h1> <div class="top-actions svelte-whg6dh"><!--[0--><span class="size-chip svelte-whg6dh">19×19</span><!--]--> <div class="menu svelte-1iupdii"><button type="button" class="more svelte-1iupdii" aria-label="More options" aria-haspopup="menu" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="4" r="1.6" fill="currentColor"></circle><circle cx="10" cy="10" r="1.6" fill="currentColor"></circle><circle cx="10" cy="16" r="1.6" fill="currentColor"></circle></svg></button> <!--[-1--><!--]--></div><!----></div></header> <div class="stepper-wrap svelte-whg6dh"><nav class="stepper svelte-b1fesp" aria-label="Steps"><!--[--><button type="button" class="step svelte-b1fesp current" aria-current="step" tabindex="0"><span class="bar svelte-b1fesp" aria-hidden="true"></span> <span class="label svelte-b1fesp"><!--[-1-->1
-          Photo<!--]--></span></button><button type="button" class="step svelte-b1fesp todo" aria-disabled="true" tabindex="-1"><span class="bar svelte-b1fesp" aria-hidden="true"></span> <span class="label svelte-b1fesp"><!--[-1-->2
-          Align<!--]--></span></button><button type="button" class="step svelte-b1fesp todo" aria-disabled="true" tabindex="-1"><span class="bar svelte-b1fesp" aria-hidden="true"></span> <span class="label svelte-b1fesp"><!--[-1-->3
-          Stones<!--]--></span></button><button type="button" class="step svelte-b1fesp todo" aria-disabled="true" tabindex="-1"><span class="bar svelte-b1fesp" aria-hidden="true"></span> <span class="label svelte-b1fesp"><!--[-1-->4
-          Groups<!--]--></span></button><button type="button" class="step svelte-b1fesp todo" aria-disabled="true" tabindex="-1"><span class="bar svelte-b1fesp" aria-hidden="true"></span> <span class="label svelte-b1fesp"><!--[-1-->5
-          Score<!--]--></span></button><!--]--></nav><!----></div> <!--[-1--><!--]--> <div class="content svelte-whg6dh"><!--[0--><section class="capture svelte-ihjm1g" aria-label="Board photo setup"><div class="title-block svelte-ihjm1g"><h2 class="svelte-ihjm1g">Score a finished game</h2> <p class="svelte-ihjm1g">Photograph the board and Go Score reads the stones. Japanese scoring is the default.</p></div> <div class="section svelte-ihjm1g"><p class="label svelte-ihjm1g" id="board-size-label">Board size</p> <div class="size-grid svelte-ihjm1g" role="radiogroup" aria-labelledby="board-size-label"><!--[--><button type="button" class="size-card svelte-ihjm1g" role="radio" aria-checked="false" aria-label="9×9 Small"><span class="size-text svelte-ihjm1g">9×9</span> <span class="size-desc svelte-ihjm1g">Small</span></button><button type="button" class="size-card svelte-ihjm1g" role="radio" aria-checked="false" aria-label="13×13 Medium"><span class="size-text svelte-ihjm1g">13×13</span> <span class="size-desc svelte-ihjm1g">Medium</span></button><button type="button" class="size-card svelte-ihjm1g selected" role="radio" aria-checked="true" aria-label="19×19 Full board"><span class="size-text svelte-ihjm1g">19×19</span> <span class="size-desc svelte-ihjm1g">Full board</span></button><!--]--></div></div> <div class="section svelte-ihjm1g"><p class="label svelte-ihjm1g" id="board-photo-label">Board photo</p> <!--[-1--><div class="photo-actions svelte-ihjm1g"><button type="button" class="photo-btn primary svelte-ihjm1g"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M4.5 7.5h2.1l1.2-2h6.4l1.2 2H17.5A1.5 1.5 0 0 1 19 9v8a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 3 17V9a1.5 1.5 0 0 1 1.5-1.5Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"></path><circle cx="11" cy="13" r="3.2" fill="none" stroke="currentColor" stroke-width="1.6"></circle></svg> Take photo</button> <button type="button" class="photo-btn outline svelte-ihjm1g"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><rect x="3.5" y="4.5" width="15" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"></rect><circle cx="8" cy="9" r="1.4" fill="currentColor"></circle><path d="m5.5 15.5 3.2-3.2 2.3 2.3 3-3.5 3.5 4.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg> Choose from library</button></div> <input class="file-hidden svelte-ihjm1g" type="file" accept="image/*" capture="environment"/> <input class="file-hidden svelte-ihjm1g" type="file" accept="image/*"/><!--]--> <p class="caption svelte-ihjm1g">Shoot straight down with all four corners in frame. The photo stays on this device.</p></div> <div class="hand-wrap svelte-ihjm1g"><button type="button" class="hand svelte-ihjm1g">Place stones by hand instead</button></div></section><!--]--> <!--[0--><section class="photo svelte-1wmbiie" id="board-alignment" aria-label="Photo alignment"><!--[-1--><!--]--> <!--[-1--><!--]--> <!--[-1--><!--]--> <!--[-1--><!--]--></section><!--]--><!----> <!--[-1--><!--]--> <!--[-1--><!--]--> <!--[-1--><!--]--><!----></div> <!--[-1--><!--]--></div></div><!----><!--]--><!--]--><!--]--><!----><!--]--><!--]--><!--]--><!----> <!--[-1--><!--]--><!--]-->
-			
-			<script>
-				{
-					__sveltekit_guf1tk = {
-						base: new URL(".", location).pathname.slice(0, -1),
-						version: "1793886304426"
-					};
-
-					const element = document.currentScript.parentElement;
-
-					import("./_app/immutable/entry/start.CUexSflg.js").then(async (kit) => {
-						kit.init(__sveltekit_guf1tk);
-						const app = await import("./_app/immutable/entry/app.DC_bYnKm.js");
-						kit.start(app, element, {
-							node_ids: [0, 2],
-							data: [null,null],
-							form: null,
-							error: null
-						});
-					});
-
-					if ('serviceWorker' in navigator) {
-						const script_url = './service-worker.js';
-						const policy = globalThis?.window?.trustedTypes?.createPolicy(
-							'sveltekit-trusted-url',
-							{ createScriptURL(url) { return url; } }
-						);
-						const sanitised = policy?.createScriptURL(script_url) ?? script_url;
-						addEventListener('load', function () {
-							navigator.serviceWorker.register(sanitised, { type: 'module' });
-						});
-					}
-				}
-			</script>
-		</div>
-  </body>
+<head>
+<meta charset="UTF-8">
+<title>Go Score Estimator – Moved</title>
+<link rel="canonical" href="https://barrybecker4.github.io/go-score-estimator/">
+<meta name="robots" content="noindex, follow">
+<meta http-equiv="refresh" content="0; url=https://barrybecker4.github.io/go-score-estimator/">
+<script>location.replace('https://barrybecker4.github.io/go-score-estimator/');</script>
+</head>
+<body>
+  <p>This app now lives at <a href="https://barrybecker4.github.io/go-score-estimator/">https://barrybecker4.github.io/go-score-estimator/</a>.</p>
+</body>
 </html>
